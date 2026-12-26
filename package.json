@@ -1,0 +1,33 @@
+{
+  "name": "@local/office-mode-switch",
+  "version": "1.1.1",
+  "private": true,
+  "description": "РџРµСЂРµРєР»СЋС‡РµРЅРёРµ СЂРµР¶РёРјР° Word/Excel РІ РєРѕРјРїРѕР·РµСЂРµ Р»СЋР±РѕР№ СЃРµСЃСЃРёРё: РєРЅРѕРїРєРё РЅР°Рґ РїРѕР»РµРј РІРІРѕРґР°, РєР°Рє РЅР° СЃС‚Р°СЂС‚РѕРІРѕРј СЌРєСЂР°РЅРµ",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "dsh-desktop-workbenches",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

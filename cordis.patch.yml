@@ -1,0 +1,3 @@
+- insert:
+    - id: office-mode-switch
+      name: '@local/office-mode-switch'
